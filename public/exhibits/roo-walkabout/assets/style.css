@@ -3,12 +3,13 @@ nav {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 2vw;
     padding: 0.5em;
 }
 
 nav img{
-    height: 15vh;
+    height: 10vh;
 }
 
 nav a{
@@ -16,6 +17,7 @@ nav a{
     color: black;
     font-family: sans-serif;
     text-decoration: none;
+    font-weight: bold;
 }
 
 nav a:hover {
@@ -29,9 +31,10 @@ nav p{
     color: black;
     font-family: sans-serif;
     text-decoration: none;
+    font-weight: 550;
 }
 
-nav p:hover {
+nav p:hover:not(.special) {
     text-decoration: underline;
     text-decoration-color: #F68B1F;
     text-underline-offset: 5px;
@@ -40,11 +43,34 @@ nav p:hover {
 nav p:nth-last-child(1){
     font-weight: bold;
     background-color: #A1C04C;
-    padding: 8px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 4px;
+    transition: all ease 300ms;
 }
 
 nav p:nth-last-child(2){
     font-weight: bold;
     background-color: #F68B1F;
-    padding: 8px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 4px;
+    transition: all ease 300ms;
+}
+
+nav p.special:hover {
+    padding-bottom: 10px;
+    text-decoration: none;
+    border-right: 4px solid black;
+    border-bottom: 4px solid black;
 }
