@@ -74,3 +74,16 @@ nav p.special:hover {
     border-right: 4px solid black;
     border-bottom: 4px solid black;
 }
+
+.title {
+    background-image: url(images/Roo_hero.png);
+    display: grid;
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    font-size: 18vh;
+    color: rgba(255, 255, 255, 0.5);
+}
