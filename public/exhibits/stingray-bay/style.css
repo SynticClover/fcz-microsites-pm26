@@ -46,3 +46,79 @@
     grid-column: 5;
     grid-row: 2;   
    }
+   nav {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+    padding: 0.5em;
+}
+
+nav img{
+    height: 10vh;
+}
+
+nav a{
+    display: inline-block;
+    color: black;
+    font-family: sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    text-decoration-color: #F68B1F;
+    text-underline-offset: 5px;
+}
+
+nav p{
+    display: inline-block;
+    color: black;
+    font-family: sans-serif;
+    text-decoration: none;
+    font-weight: 550;
+}
+
+nav p:hover:not(.special) {
+    text-decoration: underline;
+    text-decoration-color: #F68B1F;
+    text-underline-offset: 5px;
+}
+
+nav p:nth-last-child(1){
+    font-weight: bold;
+    background-color: #A1C04C;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 4px;
+    transition: all ease 300ms;
+}
+
+nav p:nth-last-child(2){
+    font-weight: bold;
+    background-color: #F68B1F;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 4px;
+    transition: all ease 300ms;
+}
+
+nav p.special:hover {
+    padding-bottom: 10px;
+    text-decoration: none;
+    border-right: 4px solid black;
+    border-bottom: 4px solid black;
+}
