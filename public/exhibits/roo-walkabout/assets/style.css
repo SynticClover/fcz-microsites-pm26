@@ -47,8 +47,7 @@ nav p:nth-last-child(1){
     padding-right: 18px;
     padding-bottom: 8px;
     padding-top: 8px;
-    text-decoration: underline;
-    text-decoration-color: black;
+    border-bottom: 4px solid black;
     text-underline-offset: 8px;
     text-decoration-thickness: 4px;
     transition: all ease 300ms;
@@ -61,18 +60,17 @@ nav p:nth-last-child(2){
     padding-right: 18px;
     padding-bottom: 8px;
     padding-top: 8px;
-    text-decoration: underline;
-    text-decoration-color: black;
+    border-bottom: 4px solid black;
     text-underline-offset: 8px;
     text-decoration-thickness: 4px;
     transition: all ease 300ms;
 }
 
 nav p.special:hover {
-    padding-bottom: 10px;
+    padding-bottom: 12px;
     text-decoration: none;
-    border-right: 4px solid black;
-    border-bottom: 4px solid black;
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
 }
 
 .title {
@@ -86,4 +84,5 @@ nav p.special:hover {
     align-items: center;
     font-size: 18vh;
     color: rgba(255, 255, 255, 0.5);
+    margin-top: 0px;
 }
