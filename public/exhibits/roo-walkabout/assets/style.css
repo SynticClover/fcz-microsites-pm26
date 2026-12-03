@@ -86,3 +86,32 @@ nav p.special:hover {
     color: rgba(255, 255, 255, 0.5);
     margin-top: 0px;
 }
+
+.animals {
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+}
+.animals a {
+  padding: 10px;
+  grid-row: auto;
+  background-color: black;
+}
+/* bamboo */
+.animals a:nth-child(1){ 
+ grid-column: 5;   
+}
+/* cow-nose */
+.animals a:nth-child(2){
+    grid-column: 4;   
+   }
+/* nurse */
+.animals a:nth-child(3){
+    grid-column: 4;
+    grid-row: 1;
+   }
+/* southern */
+.animals a:nth-child(4){
+    grid-column: 5;
+    grid-row: 2;   
+   }
