@@ -18,12 +18,14 @@ nav a{
     font-family: sans-serif;
     text-decoration: none;
     font-weight: bold;
+    font-size: small;
 }
 
 nav a:hover {
     text-decoration: underline;
     text-decoration-color: #F68B1F;
-    text-underline-offset: 5px;
+    text-underline-offset: 7px;
+    text-decoration-thickness: 2px;
 }
 
 nav p{
@@ -32,12 +34,14 @@ nav p{
     font-family: sans-serif;
     text-decoration: none;
     font-weight: 550;
+    font-size: small;
 }
 
 nav p:hover:not(.special) {
     text-decoration: underline;
     text-decoration-color: #F68B1F;
-    text-underline-offset: 5px;
+    text-underline-offset: 7px;
+    text-decoration-thickness: 2px;
 }
 
 nav p:nth-last-child(1){
@@ -115,3 +119,22 @@ nav p.special:hover {
     grid-column: 5;
     grid-row: 2;   
    }
+
+section.head-of-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #A1C04C;
+}
+
+section.head-of-page img {
+    height: 30vw;
+}
+
+section.head-of-page div.animal-extra-info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: end;
+    font-size: 2vw;
+    font-family: sans-serif;
+}
