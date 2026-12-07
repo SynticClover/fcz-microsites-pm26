@@ -159,12 +159,31 @@ th {
     font-family: 'Courier New', Courier, monospace;
 }
 
+section.aside-info p.constat{
+    font-size: 2vw;
+    font-family: sans-serif;
+}
+
+section.aside-info p.constat em.LECO{
+    font-style: normal;
+}
+
 img.Distribution_map_image {
     height: 50vh;
     width: auto;
     border: 3px solid black;
 }
 
-/* aside.Scientific-classification-table {
+ body aside, body main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+ }
 
-} */
+ main section{
+    grid-column-start: 1;
+ }
+ 
+ section.aside-info {
+    grid-column-start: 2;
+ }
