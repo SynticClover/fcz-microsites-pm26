@@ -144,8 +144,7 @@ h2 {
     font-size: 3vw;
 }
 
-table,
-td {
+table, td {
     border: 1px solid black;
     padding: 0.3em;
 }
@@ -174,10 +173,10 @@ img.Distribution_map_image {
     border: 3px solid black;
 }
 
- body aside, body main{
+ /* body:not(){
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 30vw;
+    grid-template-rows: 10vh 30vh;
  }
 
  main section{
@@ -186,4 +185,4 @@ img.Distribution_map_image {
  
  section.aside-info {
     grid-column-start: 2;
- }
+ } */
