@@ -173,16 +173,22 @@ img.Distribution_map_image {
     border: 3px solid black;
 }
 
- /* body:not(){
+div.actual-body{
     display: grid;
-    grid-template-columns: 1fr 30vw;
-    grid-template-rows: 10vh 30vh;
+    grid-template-columns: 1fr 1fr;
+    grid-row-start: 1;
  }
 
- main section{
+ main.animal-main{
     grid-column-start: 1;
+    grid-row-start: 1;
  }
  
  section.aside-info {
     grid-column-start: 2;
- } */
+ }
+
+ aside {
+    display: grid;
+    grid-column-start: 2;
+ }
