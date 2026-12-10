@@ -192,3 +192,79 @@ div.actual-body{
     display: grid;
     grid-column-start: 2;
  }
+
+ section img.Distribution_map_image {
+    height: 30vw;
+ }
+
+ @media screen and (max-width: 1023px) {
+    nav {
+        background-color: white;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 1vw;
+        padding: 0.3em;
+    }
+    
+    nav img{
+        height: 7vh;
+    }
+    
+    nav a{
+        display: inline-block;
+        color: black;
+        font-family: sans-serif;
+        font-weight: bold;
+        font-size: small;
+    }
+    
+    nav p:not(.special){
+        display: inline-block;
+        color: black;
+        font-family: sans-serif;
+        text-decoration: none;
+        font-weight: 550;
+        font-size: small;
+    }
+    
+    nav p:nth-last-child(1){
+        font-weight: bold;
+        background-color: #A1C04C;
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        border-bottom: 4px solid black;
+        transition: all ease 300ms;
+    }
+    
+    nav p:nth-last-child(2){
+        font-weight: bold;
+        background-color: #F68B1F;
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        border-bottom: 4px solid black;
+        transition: all ease 300ms;
+    }
+
+    .title {
+        background-image: url(images/Roo_hero.png);
+        display: grid;
+        height: 50vh;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        justify-content: center;
+        align-items: center;
+        font-size: 9vh;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    section img.Distribution_map_image {
+        height: 40vw;
+     }
+ }
