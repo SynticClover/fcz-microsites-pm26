@@ -251,6 +251,26 @@ div.actual-body{
         transition: all ease 300ms;
     }
 
+    nav p:hover:not(.special) {
+        text-decoration: none;
+    }
+
+    nav a:hover {
+        text-decoration: none;
+    }
+
+    nav p.special:hover {
+        font-weight: bold;
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        border-bottom: 4px solid black;
+        text-underline-offset: 8px;
+        text-decoration-thickness: 4px;
+        transition: all ease 300ms;
+    }
+
     .title {
         background-image: url(images/Roo_hero.png);
         display: grid;
@@ -267,4 +287,114 @@ div.actual-body{
     section img.Distribution_map_image {
         height: 40vw;
      }
+ }
+
+ @media screen and (max-width: 767px) {
+    nav {
+        background-color: white;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 5vw;
+        padding: 0.5em;
+    }
+    
+    nav img{
+        height: 6vh;
+    }
+    
+    nav a{
+        display: none;
+    }
+    
+    nav a:hover {
+        text-decoration: underline;
+        text-decoration-color: #F68B1F;
+        text-underline-offset: 7px;
+        text-decoration-thickness: 2px;
+    }
+    
+    nav p:not(.special){
+        display: none;
+    }
+    
+    nav p:hover:not(.special) {
+        text-decoration: underline;
+        text-decoration-color: #F68B1F;
+        text-underline-offset: 7px;
+        text-decoration-thickness: 2px;
+    }
+    
+    nav p:nth-last-child(1){
+        font-weight: bold;
+        background-color: #A1C04C;
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        border-bottom: 4px solid black;
+        text-underline-offset: 8px;
+        text-decoration-thickness: 4px;
+        transition: all ease 300ms;
+    }
+    
+    nav p:nth-last-child(2){
+        font-weight: bold;
+        background-color: #F68B1F;
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        border-bottom: 4px solid black;
+        text-underline-offset: 8px;
+        text-decoration-thickness: 4px;
+        transition: all ease 300ms;
+    }
+    
+    nav p.special:hover {
+        padding-bottom: 12px;
+        text-decoration: none;
+        border-right: 3px solid black;
+        border-bottom: 3px solid black;
+    }
+
+    .title {
+        background-image: url(images/Roo_hero.png);
+        display: grid;
+        height: 30vh;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        justify-content: center;
+        align-items: center;
+        font-size: 4vh;
+        color: rgba(255, 255, 255, 0.5);
+
+        
+    }
+
+    .animals a {
+        padding: 5px;
+        grid-row: auto;
+        background-color: black;
+      }
+      /* bamboo */
+      .animals a:nth-child(1){ 
+       grid-column: 5;   
+      }
+      /* cow-nose */
+      .animals a:nth-child(2){
+          grid-column: 4;   
+         }
+      /* nurse */
+      .animals a:nth-child(3){
+          grid-column: 4;
+          grid-row: 1;
+         }
+      /* southern */
+      .animals a:nth-child(4){
+          grid-column: 5;
+          grid-row: 2;   
+         }
  }
