@@ -353,10 +353,15 @@ div.actual-body{
     }
     
     nav p.special:hover {
-        padding-bottom: 12px;
-        text-decoration: none;
-        border-right: 3px solid black;
-        border-bottom: 3px solid black;
+        font-weight: bold;
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        border-bottom: 4px solid black;
+        text-underline-offset: 8px;
+        text-decoration-thickness: 4px;
+        transition: all ease 300ms;
     }
 
     .title {
@@ -397,4 +402,7 @@ div.actual-body{
           grid-column: 5;
           grid-row: 2;   
          }
+    .animals img{
+        height: 40vw;
+    }
  }
