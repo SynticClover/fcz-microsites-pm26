@@ -1,9 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 .HeroBay {
     background-image: url(assets/images/hero_bay.png);
     display: grid;
-    font-family: "Lobster";
+    font-family: "Open Sans";
     height: 100vh;
     grid-row: 1;
     margin-top: 2px;
@@ -16,7 +16,9 @@
     color: rgba(255, 255, 255, 0.5)
 }
 
-
+em {
+font-weight: 700;
+}
 .animals {
     display: grid;
     text-decoration: none;
@@ -30,39 +32,30 @@
     justify-content: center;
     align-items: center;
     padding: 10px;
-    grid-row: auto;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
 }
 
-a .text {
+a #nurse, a #cow, a #bamboo, a #south {
     border-radius: 4%;
-    display: grid;
+    display: flex;
+    margin: 0;
+    align-self: center;
     justify-content: center;
     align-items: center;
-    height: 29vh;
-    width: 29vh;
+    height: 29.2vh;
+    width: 29.2vh;
+    flex-wrap: wrap;
     opacity: 0;
     background-color: rgba(0, 0, 0, 0.423);
     text-decoration: none;
-    font-family: "lobster";
+    font-family: "Open Sans";
+    font-weight: 200;
     color: aliceblue;
     font-size: 5vh;
+    flex-direction: column;
 }
- a .text :nth-child(4) {
-    border-radius: 4%;
-    display: grid;
-    justify-content: center;
-    align-items: center;
-    height: 29vh;
-    width: 29vh;
-    opacity: 0;
-    background-color: rgba(0, 0, 0, 0.423);
-    text-decoration: none;
-    font-family: "lobster";
-    color: aliceblue;
-    font-size: 5vh;
-}
-a:hover .text{
+
+a:hover #nurse, a:hover #south, a:hover #bamboo, a:hover #cow{
     opacity: 1;
     transition: .5s ease-in;
 }
@@ -192,4 +185,7 @@ nav p.special:hover {
     text-decoration: none;
     border-right: 4px solid black;
     border-bottom: 4px solid black;
+}
+@media screen and (max-width: 1023px) {
+    
 }
