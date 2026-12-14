@@ -370,8 +370,6 @@ div.actual-body{
         align-items: center;
         font-size: 4vh;
         color: rgba(255, 255, 255, 0.5);
-
-        
     }
 
     .animals a {
@@ -397,4 +395,54 @@ div.actual-body{
           grid-column: 5;
           grid-row: 2;   
          }
- }
+
+    section.head-of-page {
+    display: grid;
+    grid-template-rows: 30vw 25vw;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: #A1C04C;
+    }
+
+    section.head-of-page img {
+        grid-column-start: 2;
+        height: 30vw;
+    }
+
+    section.head-of-page div.animal-extra-info {
+        grid-row-start: 2;
+        grid-column-start: 2;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: end;
+        font-size: 2vw;
+        font-family: sans-serif;
+    }
+
+    div.actual-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-row-start: 1;
+    grid-template-rows: 1fr 1fr;
+    }
+
+    main.animal-main {
+    grid-column-start: 1;
+    grid-row-start: 1;
+    }
+ 
+    section.aside-info {
+    grid-column-start: 2;
+    }
+
+    aside {
+    display: grid;
+    grid-column-start: 1;
+    grid-row-start: 2;
+    }
+
+    section.aside-info p.constat{
+    font-size: 4vw;
+    font-family: sans-serif;
+}
+}
